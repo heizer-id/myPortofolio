@@ -52,16 +52,16 @@ const { projects } = useProjects()
 // Experience Data
 const experiences = [
   {
-    role: 'IT Staff',
+    role: 'Staff IT',
     company: 'STAH Dharma Nusantara Jakarta',
-    period: '2023 - Sekarang',
-    desc: 'Mengelola infrastruktur TI kampus, mengembangkan sistem informasi akademik, dan menjaga keamanan jaringan.'
+    period: 'Juli 2025 - Sekarang',
+    desc: 'Troubleshooting perangkat dan jaringan, dukungan teknis dosen/mahasiswa/tenaga kependidikan, serta mengelola server Linux, hosting, SIAK, dan LMS.'
   },
   {
-    role: 'Freelance Web Developer',
-    company: 'Mandiri',
-    period: '2020 - Sekarang',
-    desc: 'Mengembangkan solusi web untuk berbagai klien menggunakan Laravel dan WordPress.'
+    role: 'WordPress Developer (Freelance)',
+    company: 'Dandy Guest House',
+    period: 'Juli - September 2021',
+    desc: 'Merancang, mengembangkan, dan memelihara situs web perusahaan menggunakan WordPress, termasuk tema, plugin, hosting, dan domain.'
   }
 ]
 </script>
@@ -107,6 +107,9 @@ const experiences = [
               <a href="#projects" class="px-6 py-3 lg:px-8 lg:py-4 bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 rounded-xl font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-all hover:-translate-y-1 text-sm lg:text-base">
                 Lihat Project
               </a>
+              <NuxtLink to="/cv" class="px-6 py-3 lg:px-8 lg:py-4 bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 rounded-xl font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-all hover:-translate-y-1 text-sm lg:text-base">
+                Lihat CV
+              </NuxtLink>
             </div>
 
             <div class="flex items-center gap-4 lg:gap-6 pt-2 text-slate-400">
