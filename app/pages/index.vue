@@ -28,7 +28,7 @@ onUnmounted(() => {
 useHead({
   title: 'Nur Sawaluddin - Backend & WordPress Developer',
   meta: [
-    { name: 'description', content: 'Backend Developer specialized in Laravel, PostgreSQL, and WordPress development.' }
+    { name: 'description', content: 'Backend & WordPress Developer: membangun sistem backend, website kampus, dan solusi WordPress yang cepat, aman, dan rapi.' }
   ]
 })
 
@@ -42,6 +42,8 @@ const skills = [
   { name: 'Docker', icon: 'SiDocker', color: 'text-blue-400' },
   { name: 'Redis', icon: 'SiRedis', color: 'text-red-500' },
   { name: 'Git', icon: 'SiGit', color: 'text-orange-500' },
+  { name: 'Next.js', icon: 'SiNextdotjs', color: 'text-slate-700' },
+  { name: 'MySQL', icon: 'SiMysql', color: 'text-sky-600' },
 ]
 
 // Project Data
@@ -52,14 +54,14 @@ const experiences = [
   {
     role: 'IT Staff',
     company: 'STAH Dharma Nusantara Jakarta',
-    period: '2023 - Present',
-    desc: 'Managing university IT infrastructure, developing academic information systems, and maintaining network security.'
+    period: '2023 - Sekarang',
+    desc: 'Mengelola infrastruktur TI kampus, mengembangkan sistem informasi akademik, dan menjaga keamanan jaringan.'
   },
   {
     role: 'Freelance Web Developer',
-    company: 'Self-employed',
-    period: '2020 - Present',
-    desc: 'Developing custom web solutions for various clients using Laravel and WordPress.'
+    company: 'Mandiri',
+    period: '2020 - Sekarang',
+    desc: 'Mengembangkan solusi web untuk berbagai klien menggunakan Laravel dan WordPress.'
   }
 ]
 </script>
@@ -95,7 +97,7 @@ const experiences = [
             </h1>
             
             <p class="text-base lg:text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
-              I build robust, scalable backend systems and custom WordPress solutions. Focused on performance, security, and clean architecture.
+              Saya membangun sistem backend yang kokoh dan mudah dikembangkan, serta solusi WordPress yang disesuaikan kebutuhan. Fokus pada performa, keamanan, dan arsitektur yang bersih.
             </p>
             
             <div class="flex flex-wrap gap-3 lg:gap-4 pt-2">
@@ -135,7 +137,7 @@ const experiences = [
     <section class="py-20 bg-slate-50 dark:bg-slate-800/50">
       <div class="container mx-auto px-6">
         <div class="text-center mb-16">
-          <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Technical Expertise</h2>
+          <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Keahlian Teknis</h2>
           <div class="h-1 w-12 bg-primary mx-auto rounded-full"></div>
         </div>
         
@@ -155,7 +157,7 @@ const experiences = [
     <section class="py-24">
       <div class="container mx-auto px-6">
          <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-12 text-center">Professional Journey</h2>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-12 text-center">Perjalanan Profesional</h2>
             
             <div class="space-y-8">
                <div v-for="(exp, index) in experiences" :key="index" class="relative pl-8 md:pl-0">
@@ -185,11 +187,11 @@ const experiences = [
        <div class="container mx-auto px-6">
           <div class="flex items-end justify-between mb-12">
              <div>
-               <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Featured Projects</h2>
+               <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Project Unggulan</h2>
                <div class="h-1 w-12 bg-primary rounded-full"></div>
              </div>
              <NuxtLink to="/projects" class="hidden md:flex items-center gap-2 text-slate-500 hover:text-primary transition-colors font-medium">
-               View All Projects
+               Lihat Semua Project
                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
              </NuxtLink>
           </div>
@@ -224,7 +226,7 @@ const experiences = [
                       {{ project.short_desc || project.description }}
                     </p>
                     <div class="inline-flex items-center text-primary font-semibold text-sm">
-                      View Case Study 
+                      Lihat Detail Project 
                       <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
                     </div>
                  </div>
@@ -233,7 +235,7 @@ const experiences = [
           
           <div class="mt-8 text-center md:hidden">
              <NuxtLink to="/projects" class="inline-flex items-center gap-2 text-primary font-medium">
-                View All Projects
+                Lihat Semua Project
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
              </NuxtLink>
           </div>
@@ -249,12 +251,12 @@ const experiences = [
           <div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-secondary/20 rounded-full blur-3xl"></div>
           
           <div class="relative z-10 max-w-6xl mx-auto">
-             <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Ready to launch your next idea?</h2>
+             <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Siap mewujudkan ide berikutnya?</h2>
              <p class="text-indigo-100 text-lg md:text-xl mb-10 leading-relaxed max-w-4xl mx-auto">
-               I'm available for freelance projects and consulting. Let's discuss how we can build scalable solutions together.
+               Saya terbuka untuk peluang kerja tetap, project freelance, dan konsultasi. Mari diskusikan bagaimana kita bisa membangun solusi yang tepat bersama.
              </p>
              <NuxtLink to="/hire" class="inline-block px-10 py-4 bg-white text-primary rounded-xl font-bold hover:bg-indigo-50 transition-all shadow-xl hover:-translate-y-1">
-               Start a Project
+               Mulai Project
              </NuxtLink>
           </div>
        </div>

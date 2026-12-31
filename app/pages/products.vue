@@ -6,9 +6,9 @@ definePageMeta({
 const { products } = useProducts()
 
 useHead({
-  title: 'Store - Nur Sawaluddin',
+  title: 'Toko Rekomendasi - Nur Sawaluddin',
   meta: [
-    { name: 'description', content: 'Curated products and desk setup gear recommended by Nur Sawaluddin.' }
+    { name: 'description', content: 'Produk dan perlengkapan kerja pilihan yang dipakai dan direkomendasikan Nur Sawaluddin.' }
   ]
 })
 </script>
@@ -30,15 +30,15 @@ useHead({
               <span class="relative flex h-2 w-2">
                 <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
               </span>
-              Curated Gear
+              Pilihan Saya
             </div>
             
             <h1 class="text-4xl lg:text-6xl font-bold tracking-tight text-slate-900 dark:text-white mb-6 leading-tight">
-              My <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Gear Store</span>
+              Toko <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Rekomendasi</span>
             </h1>
             
             <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-4xl mx-auto">
-              A carefully selected collection of tech gear, accessories, and tools that I use and recommend.
+              Kumpulan perlengkapan teknologi, aksesori, dan alat kerja yang saya pakai dan rekomendasikan.
             </p>
         </div>
       </div>
@@ -73,7 +73,7 @@ useHead({
                         <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-800 mt-auto">
                             <div class="text-lg font-bold text-primary">{{ product.price }}</div>
                             <a :href="product.link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-lg text-sm font-semibold hover:opacity-90 transition-opacity">
-                                Buy Now
+                                Beli Sekarang
                                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
                             </a>
                         </div>

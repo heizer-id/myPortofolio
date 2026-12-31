@@ -53,19 +53,19 @@ const submitForm = async () => {
       </button>
       
       <div class="text-center mb-6">
-        <div class="inline-block px-3 py-1 rounded-full bg-green-100 text-green-700 text-xs font-semibold mb-3">Available for Work</div>
-        <h2 class="text-2xl font-bold text-gray-900 dark:text-white">Project Inquiry</h2>
-        <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Tell me about your project and I will get back to you soon.</p>
+        <div class="inline-block px-3 py-1 rounded-full bg-green-100 text-green-700 text-xs font-semibold mb-3">Terbuka untuk Kerja & Freelance</div>
+        <h2 class="text-2xl font-bold text-gray-900 dark:text-white">Hubungi Saya</h2>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Ceritakan kebutuhanmu, saya balas secepatnya.</p>
       </div>
 
       <form @submit.prevent="submitForm" class="space-y-4">
         <div>
-          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Name</label>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Nama</label>
           <input 
             v-model="contactName" 
             type="text" 
             class="w-full px-4 py-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-slate-900 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" 
-            placeholder="Your Name" 
+            placeholder="Nama kamu" 
             required 
           />
         </div>
@@ -75,17 +75,17 @@ const submitForm = async () => {
             v-model="contactEmail" 
             type="email" 
             class="w-full px-4 py-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-slate-900 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" 
-            placeholder="Email Address" 
+            placeholder="Alamat email" 
             required 
           />
         </div>
         <div>
-          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Message</label>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Pesan</label>
           <textarea 
             v-model="contactMessage" 
             rows="4" 
             class="w-full px-4 py-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-slate-900 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-none" 
-            placeholder="Explain your project..." 
+            placeholder="Ceritakan project atau peluangnya..." 
             required
           ></textarea>
         </div>
@@ -95,7 +95,7 @@ const submitForm = async () => {
           class="w-full py-3 px-4 bg-primary hover:bg-primary/90 text-white font-medium rounded-xl shadow-lg shadow-primary/20 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
           :disabled="isLoading"
         >
-          {{ isLoading ? 'Sending...' : 'Send Inquiry' }}
+          {{ isLoading ? 'Mengirim...' : 'Kirim Pesan' }}
         </button>
       </form>
     </div>

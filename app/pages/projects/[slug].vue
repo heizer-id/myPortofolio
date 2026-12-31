@@ -46,7 +46,7 @@ useHead({
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="mr-2">
                 <path d="M19 12H5M12 19l-7-7 7-7"/>
               </svg>
-              Back to Projects
+              Kembali ke Project
            </NuxtLink>
 
            <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -81,15 +81,15 @@ useHead({
               <div class="bg-slate-50 dark:bg-slate-800/50 rounded-3xl p-8 border border-slate-100 dark:border-slate-800">
                   <div class="grid grid-cols-2 gap-8">
                       <div>
-                          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Client</div>
+                          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Klien</div>
                           <div class="text-slate-900 dark:text-white font-medium">{{ project.client }}</div>
                       </div>
                       <div>
-                          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Company</div>
+                          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Institusi</div>
                           <div class="text-slate-900 dark:text-white font-medium">{{ project.company }}</div>
                       </div>
                        <div>
-                          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Year</div>
+                          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Tahun</div>
                           <div class="text-slate-900 dark:text-white font-medium">{{ project.year }}</div>
                       </div>
                       <div>
@@ -127,7 +127,7 @@ useHead({
       <!-- Content/Details Placeholder (Optional for future expansion) -->
       <section class="py-20 mx-auto px-6 container max-w-4xl text-slate-600 dark:text-slate-400 leading-relaxed text-lg">
          <p>
-            More detailed breakdown of the development process, challenges faced, and solutions implemented for this project will be added here.
+            Rincian proses pengembangan, tantangan, dan solusi pada project ini akan ditambahkan di sini.
          </p>
       </section>
 
@@ -138,7 +138,7 @@ useHead({
           <h1 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">Proyek Tidak Ditemukan</h1>
           <p class="text-slate-500 mb-6">Proyek yang Anda cari tidak ada.</p>
           <NuxtLink to="/projects" class="px-6 py-2 bg-primary text-white rounded-xl font-medium hover:bg-primary/90 transition-colors">
-            Kembali ke Projects
+            Kembali ke Project
           </NuxtLink>
       </div>
     </div>

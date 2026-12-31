@@ -6,9 +6,9 @@ definePageMeta({
 const { projects } = useProjects()
 
 useHead({
-  title: 'Projects - Nur Sawaluddin',
+  title: 'Project - Nur Sawaluddin',
   meta: [
-    { name: 'description', content: 'Portfolio of projects by Nur Sawaluddin - Backend & WordPress Developer' }
+    { name: 'description', content: 'Portofolio project Nur Sawaluddin - Backend & WordPress Developer' }
   ]
 })
 </script>
@@ -30,16 +30,15 @@ useHead({
               <span class="relative flex h-2 w-2">
                 <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
-              My Work
+              Karya Saya
             </div>
             
             <h1 class="text-4xl lg:text-6xl font-bold tracking-tight text-slate-900 dark:text-white mb-6 leading-tight">
-              Featured <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Projects</span>
+              Project <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Unggulan</span>
             </h1>
             
             <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-4xl mx-auto">
-              A collection of projects I've worked on, ranging from web applications to system integrations. 
-              Each project represents a unique challenge and solution.
+              Kumpulan project yang saya kerjakan, dari aplikasi web sampai integrasi sistem. Setiap project punya tantangan dan solusinya sendiri.
             </p>
         </div>
       </div>
@@ -78,7 +77,7 @@ useHead({
                             {{ project.short_desc || project.description }}
                         </p>
                         <div class="inline-flex items-center text-primary font-semibold text-sm">
-                            View Case Study 
+                            Lihat Detail Project 
                             <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
                         </div>
                     </div>
@@ -95,13 +94,13 @@ useHead({
           <div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-secondary/20 rounded-full blur-3xl"></div>
           
           <div class="relative z-10 max-w-6xl mx-auto">
-             <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Have a project in mind?</h2>
+             <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Punya project atau peluang kerja?</h2>
              <p class="text-indigo-100 text-lg md:text-xl mb-10 leading-relaxed max-w-4xl mx-auto">
-               I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+               Saya selalu terbuka mendiskusikan project baru, ide kreatif, atau peluang kerja tetap.
              </p>
              <div class="flex flex-wrap justify-center gap-4">
                  <NuxtLink to="/#contact" class="px-10 py-4 bg-white text-primary rounded-xl font-bold hover:bg-indigo-50 transition-all shadow-xl hover:-translate-y-1 flex items-center gap-2">
-                   Contact Me
+                   Hubungi Saya
                  </NuxtLink>
              </div>
           </div>

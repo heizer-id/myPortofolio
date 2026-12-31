@@ -8,7 +8,7 @@ definePageMeta({
 const { openModal } = useModal()
 
 useHead({
-  title: 'About - Nur Sawaluddin',
+  title: 'Tentang Saya - Nur Sawaluddin',
   meta: [
     { name: 'description', content: 'Tentang Nur Sawaluddin - Backend & WordPress Developer' }
   ]
@@ -35,7 +35,7 @@ const { projects } = useProjects()
               <span class="relative flex h-2 w-2">
                 <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
-              About Me
+              Tentang Saya
             </div>
             
             <h1 class="text-4xl lg:text-6xl font-bold tracking-tight text-slate-900 dark:text-white mb-6 leading-tight">
@@ -43,7 +43,7 @@ const { projects } = useProjects()
             </h1>
             
             <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed theme-text-p">
-              Saya Nur Sawaluddin, seorang Backend & WordPress Developer dengan pengalaman lebih dari 3 tahun yang berbasis di Indonesia. Saya memiliki passion yang mendalam dalam menciptakan sistem backend yang robust dan tema WordPress yang purposeful. Tujuan utama saya adalah menjembatani kesenjangan antara bisnis dan teknologi, mengubah tantangan kompleks menjadi solusi yang bermakna dan seamless.
+              Saya Nur Sawaluddin, seorang Backend & WordPress Developer berpengalaman sejak 2020 dan berbasis di Indonesia. Saya senang menciptakan sistem backend yang kokoh dan website WordPress yang sesuai tujuan. Tujuan utama saya menjembatani kebutuhan bisnis dan teknologi, mengubah tantangan kompleks menjadi solusi yang bermanfaat dan mudah dipakai.
             </p>
         </div>
       </div>
@@ -58,10 +58,10 @@ const { projects } = useProjects()
                         <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Lebih Lanjut Tentang Saya</h2>
                         <div class="h-1 w-12 bg-primary rounded-full mb-6"></div>
                         <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                            Saya memiliki latar belakang pendidikan di bidang teknologi informasi dan terus bersemangat untuk tetap update dengan teknologi dan tren development terbaru. Aktif terlibat dalam komunitas developer, saya secara rutin berpartisipasi dalam berbagai tech meetup dan conference.
+                            Saya memiliki latar belakang pendidikan di bidang teknologi informasi dan terus mengikuti perkembangan teknologi dan tren pengembangan terbaru. Saya juga aktif di komunitas developer dan rutin mengikuti meetup serta konferensi teknologi.
                         </p>
                         <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
-                            Ketika tidak sedang coding, saya menemukan ketenangan dalam mengeksplorasi teknologi baru dan berbagi pengetahuan melalui blog. Saya sangat percaya pada work-life balance yang sehat, memastikan untuk mengambil jeda dan mengisi ulang kreativitas. Di waktu luang, saya juga berkontribusi pada proyek open source.
+                            Di luar pekerjaan, saya senang mengeksplorasi teknologi baru dan berbagi pengetahuan. Saya percaya keseimbangan kerja dan hidup itu penting, jadi saya menyempatkan jeda untuk mengisi ulang kreativitas. Di waktu luang, saya juga berkontribusi pada proyek open source.
                         </p>
                     </div>
                     <div class="relative">
@@ -80,10 +80,10 @@ const { projects } = useProjects()
     <section class="py-20">
         <div class="container mx-auto px-6">
             <div class="text-center mb-16">
-               <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Proyek Sampingan</h2>
+               <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-4">Project Saya</h2>
                <div class="h-1 w-12 bg-primary mx-auto rounded-full mb-4"></div>
                <p class="text-slate-600 dark:text-slate-400 max-w-4xl mx-auto">
-                  Saya mengerjakan passion project di waktu senggang, silakan lihat (semoga Anda menyukainya).
+                  Berikut project yang saya kerjakan dan kelola, dari website kampus sampai sistem informasi akademik.
                </p>
             </div>
 
@@ -114,10 +114,10 @@ const { projects } = useProjects()
                     <div class="p-6">
                         <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2 group-hover:text-primary transition-colors">{{ project.title }}</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm mb-6 line-clamp-2 leading-relaxed">
-                            {{ project.desc }}
+                            {{ project.short_desc || project.description }}
                         </p>
                         <div class="inline-flex items-center text-primary font-semibold text-sm">
-                            View Project
+                            Lihat Project
                             <svg class="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
                         </div>
                     </div>
@@ -134,18 +134,18 @@ const { projects } = useProjects()
           <div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-secondary/20 rounded-full blur-3xl"></div>
           
           <div class="relative z-10 max-w-6xl mx-auto">
-             <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Let's work together.</h2>
+             <h2 class="text-3xl md:text-5xl font-bold text-white mb-6 tracking-tight">Mari bekerja sama.</h2>
              <p class="text-indigo-100 text-lg md:text-xl mb-10 leading-relaxed max-w-4xl mx-auto">
-               Creating user experience and visual appealing design
+               Terbuka untuk peluang kerja tetap dan project freelance. Ceritakan kebutuhanmu, saya balas secepatnya.
              </p>
              <div class="flex flex-wrap justify-center gap-4">
                  <button @click="openModal" class="px-10 py-4 bg-white text-primary rounded-xl font-bold hover:bg-indigo-50 transition-all shadow-xl hover:-translate-y-1 flex items-center gap-2">
                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg>
-                   Hire Me
+                   Hubungi Saya
                  </button>
                  <button onclick="navigator.clipboard.writeText('contact@nursawaluddin.my.id'); alert('Email Disalin!')" class="px-10 py-4 bg-indigo-600 text-white rounded-xl font-bold hover:bg-indigo-700 transition-all shadow-xl hover:-translate-y-1 flex items-center gap-2">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                    Copy Email
+                    Salin Email
                  </button>
              </div>
           </div>

@@ -6,9 +6,9 @@ definePageMeta({
 })
 
 useHead({
-  title: 'Hire Me - Nur Sawaluddin',
+  title: 'Hubungi Saya - Nur Sawaluddin',
   meta: [
-    { name: 'description', content: 'Get in touch for project inquiries and collaborations.' }
+    { name: 'description', content: 'Hubungi Nur Sawaluddin untuk peluang kerja, project freelance, dan kolaborasi.' }
   ]
 })
 
@@ -66,15 +66,15 @@ const submitForm = async () => {
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
             </span>
-            Available for Projects
+            Terbuka untuk peluang kerja & project freelance
           </div>
           
           <h1 class="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-4 tracking-tight">
-            Let's Build Something <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Amazing</span>
+            Mari Wujudkan Sesuatu yang <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Luar Biasa</span>
           </h1>
           
           <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-            Tell me about your project and I will get back to you within 24 hours.
+            Ceritakan kebutuhanmu — peluang kerja atau project freelance — saya balas dalam 24 jam.
           </p>
         </div>
       </div>
@@ -91,8 +91,8 @@ const submitForm = async () => {
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
               <div>
-                <h3 class="font-bold text-green-900 dark:text-green-100">Message Sent Successfully!</h3>
-                <p class="text-sm text-green-700 dark:text-green-300">I'll get back to you soon.</p>
+                <h3 class="font-bold text-green-900 dark:text-green-100">Pesan Terkirim!</h3>
+                <p class="text-sm text-green-700 dark:text-green-300">Terima kasih, saya akan membalas secepatnya.</p>
               </div>
             </div>
           </div>
@@ -101,12 +101,12 @@ const submitForm = async () => {
           <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 md:p-12 shadow-sm border border-slate-200 dark:border-slate-700">
             <form @submit.prevent="submitForm" class="space-y-6">
               <div>
-                <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2 uppercase tracking-wide">Name</label>
+                <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2 uppercase tracking-wide">Nama</label>
                 <input 
                   v-model="contactName" 
                   type="text" 
                   class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" 
-                  placeholder="Your Name" 
+                  placeholder="Nama kamu" 
                   required 
                 />
               </div>
@@ -117,18 +117,18 @@ const submitForm = async () => {
                   v-model="contactEmail" 
                   type="email" 
                   class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" 
-                  placeholder="your@email.com" 
+                  placeholder="email@kamu.com" 
                   required 
                 />
               </div>
 
               <div>
-                <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2 uppercase tracking-wide">Project Details</label>
+                <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2 uppercase tracking-wide">Detail Kebutuhan</label>
                 <textarea 
                   v-model="contactMessage" 
                   rows="6" 
                   class="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-none" 
-                  placeholder="Tell me about your project, timeline, budget, and any specific requirements..."
+                  placeholder="Ceritakan project atau peluangnya, target waktu, anggaran, dan kebutuhan khusus lainnya..."
                   required
                 ></textarea>
               </div>
@@ -138,20 +138,20 @@ const submitForm = async () => {
                 class="w-full py-4 px-6 bg-primary hover:bg-primary/90 text-white font-bold rounded-xl shadow-lg shadow-primary/25 transition-all hover:-translate-y-1 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0"
                 :disabled="isLoading"
               >
-                <span v-if="!isLoading">Send Project Inquiry</span>
+                <span v-if="!isLoading">Kirim Pesan</span>
                 <span v-else class="flex items-center justify-center gap-2">
                   <svg class="animate-spin h-5 w-5" viewBox="0 0 24 24">
                     <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none"></circle>
                     <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
                   </svg>
-                  Sending...
+                  Mengirim...
                 </span>
               </button>
             </form>
 
             <!-- Additional Contact Info -->
             <div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-700">
-              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Other Ways to Connect</h3>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Cara Lain Menghubungi</h3>
               <div class="space-y-3">
                 <a href="mailto:contact@nursawaluddin.my.id" class="flex items-center gap-3 text-slate-600 dark:text-slate-400 hover:text-primary dark:hover:text-primary transition-colors">
                   <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
