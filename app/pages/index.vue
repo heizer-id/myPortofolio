@@ -32,18 +32,14 @@ useHead({
   ]
 })
 
-// Skills Data
-const skills = [
-  { name: 'WordPress', icon: 'SiWordpress', color: 'text-blue-600' },
-  { name: 'Laravel', icon: 'SiLaravel', color: 'text-red-600' },
-  { name: 'PHP', icon: 'SiPhp', color: 'text-indigo-500' },
-  { name: 'JavaScript', icon: 'SiJavascript', color: 'text-yellow-500' },
-  { name: 'MySQL', icon: 'SiMysql', color: 'text-sky-600' },
-  { name: 'Linux', icon: 'SiLinux', color: 'text-slate-700' },
-  { name: 'Nginx', icon: 'SiNginx', color: 'text-green-600' },
-  { name: 'Apache', icon: 'SiApache', color: 'text-red-500' },
-  { name: 'Jaringan LAN/Wi-Fi', icon: 'SiCisco', color: 'text-sky-500' },
-  { name: 'Hosting & VPS', icon: 'SiDigitalocean', color: 'text-blue-500' },
+// Skills Data (mengikuti kategori keahlian di CV)
+const skillGroups = [
+  { name: 'Jaringan', items: 'LAN, Wi-Fi, router, switch, access point; pemantauan dan pemeliharaan jaringan' },
+  { name: 'Server & Sistem', items: 'Linux, Nginx, Apache, VPS, NAS, database, hosting, SSL, backup, keamanan server' },
+  { name: 'Pengembangan Web', items: 'WordPress, PHP, Laravel, JavaScript, MySQL' },
+  { name: 'Administrasi', items: 'Input dan pengelolaan data, dokumentasi, panduan dan laporan, pengelolaan akun pengguna, koordinasi operasional' },
+  { name: 'Microsoft Office', items: 'Word, Excel, Outlook, PowerPoint' },
+  { name: 'Bahasa', items: 'Indonesia, Inggris' },
 ]
 
 // Project Data
@@ -55,13 +51,13 @@ const experiences = [
     role: 'Staff IT',
     company: 'STAH Dharma Nusantara Jakarta',
     period: 'Juli 2025 - Sekarang',
-    desc: 'Troubleshooting perangkat dan jaringan, dukungan teknis dosen/mahasiswa/tenaga kependidikan, serta mengelola server Linux, hosting, SIAK, dan LMS.'
+    desc: 'Troubleshooting perangkat, printer, dan jaringan; instalasi dan pemantauan LAN/Wi-Fi; mengelola server Linux, Nginx/Apache, VPS, NAS, hosting, SIAK, LMS, dan repository digital; SSL, backup, keamanan, serta dokumentasi teknis.'
   },
   {
     role: 'WordPress Developer (Freelance)',
     company: 'Dandy Guest House',
     period: 'Juli - September 2021',
-    desc: 'Merancang, mengembangkan, dan memelihara situs web perusahaan menggunakan WordPress, termasuk tema, plugin, hosting, dan domain.'
+    desc: 'Merancang, mengembangkan, dan memelihara situs web perusahaan menggunakan WordPress, termasuk tema, plugin, hosting, domain, desain konten sesuai merek, dan perbaikan keamanan situs.'
   }
 ]
 </script>
@@ -144,13 +140,10 @@ const experiences = [
           <div class="h-1 w-12 bg-primary mx-auto rounded-full"></div>
         </div>
         
-        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6">
-          <div v-for="(skill, index) in skills" :key="index" class="p-6 bg-white dark:bg-white/[0.04] rounded-2xl shadow-sm hover:shadow-lg hover:shadow-primary/20 border border-slate-100 dark:border-white/10 dark:backdrop-blur transition-all hover:-translate-y-1 text-center group">
-              <div class="text-3xl mb-3 flex justify-center group-hover:scale-110 transition-transform duration-300" :class="skill.color">
-                 <!-- Icon placeholder logic same as before, keeping it simple -->
-                 <span class="font-bold font-mono">{{ skill.name.substring(0,2) }}</span>
-              </div>
-              <div class="text-sm font-medium text-slate-700 dark:text-slate-300">{{ skill.name }}</div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-left">
+          <div v-for="(group, index) in skillGroups" :key="index" class="p-6 bg-white dark:bg-white/[0.04] rounded-2xl shadow-sm hover:shadow-lg hover:shadow-primary/20 border border-slate-100 dark:border-white/10 dark:backdrop-blur transition-all hover:-translate-y-1">
+              <h3 class="text-sm font-bold uppercase tracking-widest text-primary mb-3">{{ group.name }}</h3>
+              <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">{{ group.items }}</p>
           </div>
         </div>
       </div>

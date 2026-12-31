@@ -13,8 +13,8 @@ export default <Config>{
     theme: {
         extend: {
             colors: {
-                primary: '#6366f1', // Indigo
-                secondary: '#22d3ee', // Cyan
+                primary: '#0e7490', // Teal (aksen CV)
+                secondary: '#2dd4bf', // Teal terang
                 accent: '#f59e0b', // Amber
                 dark: '#070b14', // Deep navy-black
                 light: '#f8fafc', // Slate 50
