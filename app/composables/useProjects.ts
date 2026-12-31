@@ -85,10 +85,10 @@ export const useProjects = () => {
             tags: ['Next.js', 'Google Apps Script'],
             internal_link: '/projects/inventaris-digital',
             showcase_images: [
-                '/images/inventaris-showcase.png',
-                '/images/inventaris-showcase-2.png',
-                '/images/inventaris-showcase-3.png',
-                '/images/inventaris-showcase-4.png'
+                '/images/inventaris-showcase.svg',
+                '/images/inventaris-showcase-2.svg',
+                '/images/inventaris-showcase-3.svg',
+                '/images/inventaris-showcase-4.svg'
             ]
         }
     ]

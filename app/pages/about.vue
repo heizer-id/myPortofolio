@@ -67,7 +67,7 @@ const { projects } = useProjects()
                     <div class="relative">
                         <div class="relative z-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 rotate-2 hover:rotate-0 transition-transform duration-500">
                              <!-- Using the same profile image as index.vue or a different one if available. Using the same for consistency -->
-                             <img src="/images/profile-photo.png" alt="Nur Sawaluddin" class="w-full h-auto object-cover bg-slate-200 dark:bg-slate-800">
+                             <img src="/images/profile-photo.svg" alt="Nur Sawaluddin" class="w-full h-auto object-cover bg-slate-200 dark:bg-slate-800">
                         </div>
                         <div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary opacity-20 blur-2xl -z-10 transform scale-110"></div>
                     </div>
@@ -95,7 +95,7 @@ const { projects } = useProjects()
                           v-if="project.image" 
                           :src="project.image" 
                           :alt="project.title"
-                          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                          loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                         >
                         <!-- Fallback placeholder if no image -->
                         <div v-else class="absolute inset-0 flex items-center justify-center">

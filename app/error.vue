@@ -27,7 +27,7 @@ const goToWork = () => clearError({ redirect: '/#projects' })
       <!-- Main Content -->
       <div class="error-content">
         <div class="avatar-container">
-           <img src="/images/profile-photo.png" alt="Nur Sawaluddin" class="avatar-img">
+           <img src="/images/profile-photo.svg" alt="Nur Sawaluddin" class="avatar-img">
            <div class="avatar-ring"></div>
         </div>
 

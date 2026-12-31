@@ -123,7 +123,7 @@ const experiences = [
           
           <div class="relative flex items-center justify-center order-1 lg:order-2 mt-8 lg:mt-0">
              <div class="relative z-10 w-64 h-64 lg:w-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 rotate-3 transition-transform hover:rotate-0 duration-500">
-                <img src="/images/profile-photo.png" alt="Nur Sawaluddin" class="w-full h-full object-cover bg-slate-200 dark:bg-slate-800">
+                <img src="/images/profile-photo.svg" alt="Nur Sawaluddin" fetchpriority="high" class="w-full h-full object-cover bg-slate-200 dark:bg-slate-800">
              </div>
              <!-- Decorative elements -->
              <div class="absolute top-4 right-4 lg:top-10 lg:right-10 w-16 h-16 lg:w-24 lg:h-24 bg-gradient-to-br from-primary to-purple-600 rounded-2xl -z-10 blur-xl opacity-60 animate-pulse"></div>
@@ -204,7 +204,7 @@ const experiences = [
                       v-if="project.image" 
                       :src="project.image" 
                       :alt="project.title"
-                      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     >
                     <!-- Fallback placeholder if no image -->
                     <div v-else class="absolute inset-0 flex items-center justify-center">

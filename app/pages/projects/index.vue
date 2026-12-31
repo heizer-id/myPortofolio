@@ -55,7 +55,7 @@ useHead({
                     v-if="project.image" 
                     :src="project.image" 
                     :alt="project.title"
-                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   >
                   <!-- Fallback placeholder if no image -->
                   <div v-else class="absolute inset-0 flex items-center justify-center">

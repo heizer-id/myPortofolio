@@ -108,7 +108,7 @@ useHead({
       <section class="py-12 px-6">
          <div class="container mx-auto">
              <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-slate-100 dark:border-slate-800 bg-slate-200 dark:bg-slate-800">
-                <img :src="project.image" :alt="project.title" class="w-full h-auto object-cover" />
+                <img :src="project.image" :alt="project.title" loading="lazy" class="w-full h-auto object-cover" />
              </div>
          </div>
       </section>
@@ -118,7 +118,7 @@ useHead({
          <div class="container mx-auto">
              <div class="grid gap-8">
                 <div v-for="(img, idx) in project.showcase_images" :key="idx" class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-slate-100 dark:border-slate-800 bg-slate-200 dark:bg-slate-800">
-                    <img :src="img" :alt="`${project.title} showcase ${idx + 1}`" class="w-full h-auto object-cover" />
+                    <img :src="img" :alt="`${project.title} showcase ${idx + 1}`" loading="lazy" class="w-full h-auto object-cover" />
                 </div>
              </div>
          </div>
