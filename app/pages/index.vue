@@ -71,7 +71,7 @@ const experiences = [
       :class="[showNavbar ? 'translate-y-0' : '-translate-y-[200%]']"
     />
     <!-- Hero Section -->
-    <section ref="heroSection" class="relative pt-6 pb-12 lg:pt-0 lg:pb-0 min-h-screen flex items-center overflow-hidden dark:bg-[radial-gradient(ellipse_at_top,_rgba(99,102,241,0.18),_transparent_55%),radial-gradient(ellipse_at_bottom_right,_rgba(34,211,238,0.12),_transparent_50%)]">
+    <section ref="heroSection" class="relative pt-24 pb-12 lg:pt-24 lg:pb-12 min-h-screen flex items-center overflow-hidden dark:bg-[radial-gradient(ellipse_at_top,_rgba(99,102,241,0.18),_transparent_55%),radial-gradient(ellipse_at_bottom_right,_rgba(34,211,238,0.12),_transparent_50%)]">
       <!-- Clean, subtle background elements -->
       <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[300px] h-[300px] lg:w-[500px] lg:h-[500px] bg-primary/20 rounded-full blur-[100px] opacity-50 pointer-events-none"></div>
       <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[300px] h-[300px] lg:w-[500px] lg:h-[500px] bg-secondary/20 rounded-full blur-[100px] opacity-30 pointer-events-none"></div>
