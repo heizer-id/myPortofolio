@@ -19,7 +19,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { lang: 'id' },
+      htmlAttrs: { lang: 'id', class: 'dark' },
       title: 'Nur Sawaluddin - IT Technical Support & WordPress Developer',
       meta: [
         { charset: 'utf-8' },
@@ -53,7 +53,7 @@ export default defineNuxtConfig({
         },
         {
           rel: 'stylesheet',
-          href: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap'
+          href: 'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap'
         }
       ]
     }

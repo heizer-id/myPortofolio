@@ -67,7 +67,7 @@ const experiences = [
 </script>
 
 <template>
-  <div class="min-h-screen bg-white dark:bg-slate-900 transition-colors duration-300">
+  <div class="min-h-screen bg-white dark:bg-[#070b14] transition-colors duration-300">
     <!-- Navbar (Conditional) -->
     <!-- Navbar (Conditional) -->
     <AppNavbar 
@@ -75,7 +75,7 @@ const experiences = [
       :class="[showNavbar ? 'translate-y-0' : '-translate-y-[200%]']"
     />
     <!-- Hero Section -->
-    <section ref="heroSection" class="relative pt-6 pb-12 lg:pt-0 lg:pb-0 min-h-screen flex items-center overflow-hidden">
+    <section ref="heroSection" class="relative pt-6 pb-12 lg:pt-0 lg:pb-0 min-h-screen flex items-center overflow-hidden dark:bg-[radial-gradient(ellipse_at_top,_rgba(99,102,241,0.18),_transparent_55%),radial-gradient(ellipse_at_bottom_right,_rgba(34,211,238,0.12),_transparent_50%)]">
       <!-- Clean, subtle background elements -->
       <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[300px] h-[300px] lg:w-[500px] lg:h-[500px] bg-primary/20 rounded-full blur-[100px] opacity-50 pointer-events-none"></div>
       <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[300px] h-[300px] lg:w-[500px] lg:h-[500px] bg-secondary/20 rounded-full blur-[100px] opacity-30 pointer-events-none"></div>
@@ -101,7 +101,7 @@ const experiences = [
             </p>
             
             <div class="flex flex-wrap gap-3 lg:gap-4 pt-2">
-              <NuxtLink to="/hire" class="px-6 py-3 lg:px-8 lg:py-4 bg-primary hover:bg-primary/90 text-white rounded-xl font-medium transition-all shadow-lg shadow-primary/25 hover:-translate-y-1 text-sm lg:text-base">
+              <NuxtLink to="/hire" class="px-6 py-3 lg:px-8 lg:py-4 bg-gradient-to-r from-primary to-secondary hover:opacity-90 text-white rounded-xl font-semibold transition-all shadow-lg shadow-primary/40 hover:-translate-y-1 text-sm lg:text-base">
                 Mulai Project
               </NuxtLink>
               <a href="#projects" class="px-6 py-3 lg:px-8 lg:py-4 bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 rounded-xl font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-all hover:-translate-y-1 text-sm lg:text-base">
@@ -125,7 +125,7 @@ const experiences = [
           </div>
           
           <div class="relative flex items-center justify-center order-1 lg:order-2 mt-8 lg:mt-0">
-             <div class="relative z-10 w-64 h-64 lg:w-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 rotate-3 transition-transform hover:rotate-0 duration-500">
+             <div class="relative z-10 w-64 h-64 lg:w-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl shadow-primary/30 border border-white/10 ring-1 ring-white/10 rotate-2 transition-transform hover:rotate-0 duration-500">
                 <img src="/images/profile-photo.svg" alt="Nur Sawaluddin" fetchpriority="high" class="w-full h-full object-cover bg-slate-200 dark:bg-slate-800">
              </div>
              <!-- Decorative elements -->
@@ -145,7 +145,7 @@ const experiences = [
         </div>
         
         <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6">
-          <div v-for="(skill, index) in skills" :key="index" class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 dark:border-slate-700 transition-all text-center group">
+          <div v-for="(skill, index) in skills" :key="index" class="p-6 bg-white dark:bg-white/[0.04] rounded-2xl shadow-sm hover:shadow-lg hover:shadow-primary/20 border border-slate-100 dark:border-white/10 dark:backdrop-blur transition-all hover:-translate-y-1 text-center group">
               <div class="text-3xl mb-3 flex justify-center group-hover:scale-110 transition-transform duration-300" :class="skill.color">
                  <!-- Icon placeholder logic same as before, keeping it simple -->
                  <span class="font-bold font-mono">{{ skill.name.substring(0,2) }}</span>
@@ -200,7 +200,7 @@ const experiences = [
           </div>
 
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-             <NuxtLink v-for="(project, index) in projects" :key="index" :to="project.internal_link" class="group bg-white dark:bg-slate-900 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100 dark:border-slate-800 transition-all duration-300 hover:-translate-y-1">
+             <NuxtLink v-for="(project, index) in projects" :key="index" :to="project.internal_link" class="group bg-white dark:bg-white/[0.04] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-primary/20 border border-slate-100 dark:border-white/10 transition-all duration-300 hover:-translate-y-1">
                  <div class="h-56 bg-slate-100 dark:bg-slate-800 relative overflow-hidden">
                     <!-- Project Thumbnail Image -->
                     <img 

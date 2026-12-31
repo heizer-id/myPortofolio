@@ -13,15 +13,15 @@ export default <Config>{
     theme: {
         extend: {
             colors: {
-                primary: '#1e3a8a', // Deep Blue
-                secondary: '#0891b2', // Cyan/Teal
+                primary: '#6366f1', // Indigo
+                secondary: '#22d3ee', // Cyan
                 accent: '#f59e0b', // Amber
-                dark: '#0f172a', // Slate 900
+                dark: '#070b14', // Deep navy-black
                 light: '#f8fafc', // Slate 50
             },
             fontFamily: {
                 sans: ['Inter', 'sans-serif'], // Usng Inter as proxy for Geist Sans
-                display: ['Inter', 'sans-serif'],
+                display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
             },
             animation: {
                 'fade-in': 'fadeIn 0.5s ease-out forwards',

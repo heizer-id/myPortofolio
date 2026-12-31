@@ -2,7 +2,7 @@
 import { ref, onMounted } from 'vue'
 
 // Theme Logic
-const theme = ref('light')
+const theme = ref('dark')
 
 const toggleTheme = () => {
   theme.value = theme.value === 'light' ? 'dark' : 'light'
@@ -16,12 +16,10 @@ const toggleTheme = () => {
 
 onMounted(() => {
   const savedTheme = localStorage.getItem('theme')
-  if (savedTheme) {
-    theme.value = savedTheme
-    if (savedTheme === 'dark') {
-      document.documentElement.classList.add('dark')
-    }
-  } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+  if (savedTheme === 'light') {
+    theme.value = 'light'
+    document.documentElement.classList.remove('dark')
+  } else {
     theme.value = 'dark'
     document.documentElement.classList.add('dark')
   }

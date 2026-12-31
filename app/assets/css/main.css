@@ -7,5 +7,29 @@ html {
 }
 
 body {
-  @apply bg-light text-dark font-sans antialiased;
+  @apply bg-dark text-slate-200 font-sans antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Plus Jakarta Sans', Inter, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: #6366f1;
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #070b14;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
 }
