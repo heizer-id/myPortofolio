@@ -8,7 +8,7 @@
                 <span class="text-xl font-bold text-slate-900 dark:text-white">Nur Sawaluddin</span>
              </div>
              <p class="text-slate-500 dark:text-slate-400 leading-relaxed max-w-sm">
-               Backend & WordPress Developer. Saya membangun sistem backend dan website yang cepat, aman, dan gampang dirawat.
+               IT Technical Support & WordPress Developer. Staff IT STAH Dharma Nusantara Jakarta — jaringan, server Linux, hosting, dan website WordPress.
              </p>
              <div class="flex gap-4 mt-6">
                <a href="https://github.com/heizer-id" target="_blank" rel="noopener noreferrer" aria-label="GitHub Nur Sawaluddin" class="w-10 h-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-all duration-300">

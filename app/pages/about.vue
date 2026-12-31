@@ -10,7 +10,7 @@ const { openModal } = useModal()
 useHead({
   title: 'Tentang Saya - Nur Sawaluddin',
   meta: [
-    { name: 'description', content: 'Tentang Nur Sawaluddin - Backend & WordPress Developer' }
+    { name: 'description', content: 'Tentang Nur Sawaluddin - IT Technical Support & WordPress Developer' }
   ]
 })
 
@@ -43,7 +43,7 @@ const { projects } = useProjects()
             </h1>
             
             <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed theme-text-p">
-              Saya Nur Sawaluddin, seorang Backend & WordPress Developer berpengalaman sejak 2020 dan berbasis di Indonesia. Saya senang menciptakan sistem backend yang kokoh dan website WordPress yang sesuai tujuan. Tujuan utama saya menjembatani kebutuhan bisnis dan teknologi, mengubah tantangan kompleks menjadi solusi yang bermanfaat dan mudah dipakai.
+              Saya Nur Sawaluddin, S.Pd, IT Technical Support yang berbasis di Bogor, Jawa Barat. Sejak Juli 2025 saya menjadi Staff IT di STAH Dharma Nusantara Jakarta, menangani troubleshooting perangkat dan jaringan, dukungan teknis untuk dosen, mahasiswa, dan tenaga kependidikan, serta pengelolaan server Linux, hosting, dan website WordPress. Sebelumnya saya mengerjakan website WordPress sebagai freelance untuk Dandy Guest House pada Juli–September 2021.
             </p>
         </div>
       </div>
@@ -58,10 +58,10 @@ const { projects } = useProjects()
                         <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Lebih Lanjut Tentang Saya</h2>
                         <div class="h-1 w-12 bg-primary rounded-full mb-6"></div>
                         <p class="text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                            Saya memiliki latar belakang pendidikan di bidang teknologi informasi dan terus mengikuti perkembangan teknologi dan tren pengembangan terbaru. Saya juga aktif di komunitas developer dan rutin mengikuti meetup serta konferensi teknologi.
+                            Latar belakang pendidikan saya S1 Pendidikan Agama Hindu di STAH Dharma Nusantara Jakarta (2022–2026) dan SMK Nusa Widya Mandiri Bogor jurusan Teknik Komputer dan Jaringan (2015–2018). Kombinasi itu yang membentuk cara saya bekerja: teknis di lapangan, rapi di dokumentasi.
                         </p>
                         <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
-                            Di luar pekerjaan, saya senang mengeksplorasi teknologi baru dan berbagi pengetahuan. Saya percaya keseimbangan kerja dan hidup itu penting, jadi saya menyempatkan jeda untuk mengisi ulang kreativitas. Di waktu luang, saya juga berkontribusi pada proyek open source.
+                            Keahlian saya meliputi administrasi dan Microsoft Office, jaringan LAN/Wi-Fi (router, switch, access point), server dan sistem (Linux, Nginx, Apache, VPS, NAS, database, hosting, SSL, backup, keamanan), serta pengembangan web dengan WordPress, PHP, Laravel, JavaScript, dan MySQL.
                         </p>
                     </div>
                     <div class="relative">

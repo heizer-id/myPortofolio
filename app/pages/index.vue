@@ -26,24 +26,24 @@ onUnmounted(() => {
 })
 
 useHead({
-  title: 'Nur Sawaluddin - Backend & WordPress Developer',
+  title: 'Nur Sawaluddin - IT Technical Support & WordPress Developer',
   meta: [
-    { name: 'description', content: 'Backend & WordPress Developer: membangun sistem backend, website kampus, dan solusi WordPress yang cepat, aman, dan rapi.' }
+    { name: 'description', content: 'IT Technical Support & WordPress Developer: Staff IT STAH Dharma Nusantara Jakarta, mengelola jaringan, server Linux, hosting, dan website WordPress.' }
   ]
 })
 
 // Skills Data
 const skills = [
-  { name: 'Laravel', icon: 'SiLaravel', color: 'text-red-600' },
-  { name: 'PostgreSQL', icon: 'SiPostgresql', color: 'text-blue-500' },
-  { name: 'Vue.js', icon: 'SiVuedotjs', color: 'text-green-500' },
-  { name: 'Nuxt', icon: 'SiNuxtdotjs', color: 'text-green-400' },
   { name: 'WordPress', icon: 'SiWordpress', color: 'text-blue-600' },
-  { name: 'Docker', icon: 'SiDocker', color: 'text-blue-400' },
-  { name: 'Redis', icon: 'SiRedis', color: 'text-red-500' },
-  { name: 'Git', icon: 'SiGit', color: 'text-orange-500' },
-  { name: 'Next.js', icon: 'SiNextdotjs', color: 'text-slate-700' },
+  { name: 'Laravel', icon: 'SiLaravel', color: 'text-red-600' },
+  { name: 'PHP', icon: 'SiPhp', color: 'text-indigo-500' },
+  { name: 'JavaScript', icon: 'SiJavascript', color: 'text-yellow-500' },
   { name: 'MySQL', icon: 'SiMysql', color: 'text-sky-600' },
+  { name: 'Linux', icon: 'SiLinux', color: 'text-slate-700' },
+  { name: 'Nginx', icon: 'SiNginx', color: 'text-green-600' },
+  { name: 'Apache', icon: 'SiApache', color: 'text-red-500' },
+  { name: 'Jaringan LAN/Wi-Fi', icon: 'SiCisco', color: 'text-sky-500' },
+  { name: 'Hosting & VPS', icon: 'SiDigitalocean', color: 'text-blue-500' },
 ]
 
 // Project Data
@@ -92,12 +92,12 @@ const experiences = [
             </div>
             
             <h1 class="text-4xl lg:text-7xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
-              Backend & <br>
-              <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">WordPress Dev</span>
+              IT Technical Support & <br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">WordPress Developer</span>
             </h1>
             
             <p class="text-base lg:text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
-              Saya membangun sistem backend yang kokoh dan mudah dikembangkan, serta solusi WordPress yang disesuaikan kebutuhan. Fokus pada performa, keamanan, dan arsitektur yang bersih.
+              Staff IT di STAH Dharma Nusantara Jakarta sejak Juli 2025: troubleshooting perangkat dan jaringan, mengelola server Linux dan hosting, serta membangun dan merawat website WordPress.
             </p>
             
             <div class="flex flex-wrap gap-3 lg:gap-4 pt-2">
@@ -114,12 +114,12 @@ const experiences = [
 
             <div class="flex items-center gap-4 lg:gap-6 pt-2 text-slate-400">
                <div class="flex -space-x-3">
-                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-200 dark:bg-slate-700 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">6+</div>
-                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">thn</div>
+                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-200 dark:bg-slate-700 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">IT</div>
+                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">WP</div>
                </div>
                <div class="text-xs lg:text-sm font-medium">
-                  <span class="block text-slate-900 dark:text-white font-bold">Pengalaman terbukti</span>
-                  di pengembangan web sejak 2020
+                  <span class="block text-slate-900 dark:text-white font-bold">Staff IT & WordPress Developer</span>
+                  di STAH Dharma Nusantara Jakarta sejak Juli 2025
                </div>
             </div>
           </div>

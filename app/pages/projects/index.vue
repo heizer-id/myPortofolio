@@ -8,7 +8,7 @@ const { projects } = useProjects()
 useHead({
   title: 'Project - Nur Sawaluddin',
   meta: [
-    { name: 'description', content: 'Portofolio project Nur Sawaluddin - Backend & WordPress Developer' }
+    { name: 'description', content: 'Portofolio project Nur Sawaluddin - IT Technical Support & WordPress Developer' }
   ]
 })
 </script>
