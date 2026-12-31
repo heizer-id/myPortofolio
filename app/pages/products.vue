@@ -38,7 +38,7 @@ useHead({
             </h1>
             
             <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-4xl mx-auto">
-              Kumpulan perlengkapan teknologi, aksesori, dan alat kerja yang saya pakai dan rekomendasikan.
+              Kumpulan perlengkapan teknologi, aksesori, dan alat kerja yang saya pakai dan rekomendasikan. Link di halaman ini adalah link affiliate: kalau kamu membeli lewat link tersebut, saya bisa mendapat komisi tanpa biaya tambahan untukmu.
             </p>
         </div>
       </div>
