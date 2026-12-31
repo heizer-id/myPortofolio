@@ -45,17 +45,17 @@ export const useProjects = () => {
         {
             slug: 'perpustakaan-digital',
             title: 'Perpustakaan Digital',
-            client: 'Instansi Pendidikan',
-            company: 'EduCorp',
+            client: 'STAH Dharma Nusantara Jakarta',
+            company: 'STAH Dharma Nusantara Jakarta',
             type: 'Sistem Perpustakaan',
             year: '2023',
             description: 'Solusi perpustakaan digital yang menawarkan kemudahan akses bagi mahasiswa dan fakultas ke berbagai sumber daya, dengan fitur pencarian canggih dan manajemen peminjaman.',
             image: 'https://placehold.co/800x600/111827/FFFFFF?text=Preview+Perpustakaan',
             tech: ['Next.js', 'PostgreSQL'],
-            link: '#',
+            link: 'https://perpus.stahdnj.ac.id/',
             // Fields for listing cards
             tech_stack: 'Next.js, PostgreSQL',
-            short_desc: 'Digital library system for managing book loans, returns, and digital catalogs.',
+            short_desc: 'Katalog OPAC online dan e-book digital Perpustakaan STAH Dharma Nusantara Jakarta.',
             color: 'bg-violet-500',
             tags: ['Next.js', 'PostgreSQL'],
             internal_link: '/projects/perpustakaan-digital'

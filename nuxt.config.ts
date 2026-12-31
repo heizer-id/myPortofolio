@@ -19,15 +19,27 @@ export default defineNuxtConfig({
 
   app: {
     head: {
+      htmlAttrs: { lang: 'id' },
       title: 'Nur Sawaluddin - Backend & WordPress Developer',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
-          content: 'CV Portfolio Nur Sawaluddin - Backend Developer & WordPress Developer dengan keahlian Laravel, MySQL, dan PostgreSQL'
+          content: 'Portofolio Nur Sawaluddin — Backend & WordPress Developer. Terbuka untuk peluang kerja dan project freelance: sistem backend, website kampus & organisasi, Laravel, WordPress, PostgreSQL, dan MySQL.'
         },
         { name: 'author', content: 'Nur Sawaluddin' },
+        { property: 'og:type', content: 'website' },
+        { property: 'og:locale', content: 'id_ID' },
+        { property: 'og:site_name', content: 'Nur Sawaluddin' },
+        { property: 'og:title', content: 'Nur Sawaluddin - Backend & WordPress Developer' },
+        { property: 'og:description', content: 'Backend & WordPress Developer. Terbuka untuk peluang kerja dan project freelance.' },
+        { property: 'og:url', content: 'https://my-portofolio-iota-swart.vercel.app/' },
+        { property: 'og:image', content: 'https://my-portofolio-iota-swart.vercel.app/images/profile-photo.png' },
+        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'twitter:title', content: 'Nur Sawaluddin - Backend & WordPress Developer' },
+        { name: 'twitter:description', content: 'Backend & WordPress Developer. Terbuka untuk peluang kerja dan project freelance.' },
+        { name: 'twitter:image', content: 'https://my-portofolio-iota-swart.vercel.app/images/profile-photo.png' },
       ],
       link: [
         {

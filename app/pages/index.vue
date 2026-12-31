@@ -86,7 +86,7 @@ const experiences = [
                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75"></span>
                 <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
               </span>
-              Available for Projects
+              Terbuka untuk peluang kerja & project freelance
             </div>
             
             <h1 class="text-4xl lg:text-7xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.1]">
@@ -100,21 +100,21 @@ const experiences = [
             
             <div class="flex flex-wrap gap-3 lg:gap-4 pt-2">
               <NuxtLink to="/hire" class="px-6 py-3 lg:px-8 lg:py-4 bg-primary hover:bg-primary/90 text-white rounded-xl font-medium transition-all shadow-lg shadow-primary/25 hover:-translate-y-1 text-sm lg:text-base">
-                Let's Talk
+                Mulai Project
               </NuxtLink>
               <a href="#projects" class="px-6 py-3 lg:px-8 lg:py-4 bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 rounded-xl font-medium hover:bg-slate-50 dark:hover:bg-slate-700 transition-all hover:-translate-y-1 text-sm lg:text-base">
-                View Work
+                Lihat Project
               </a>
             </div>
 
             <div class="flex items-center gap-4 lg:gap-6 pt-2 text-slate-400">
                <div class="flex -space-x-3">
-                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-200 dark:bg-slate-700 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">5yr</div>
-                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">Exp</div>
+                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-200 dark:bg-slate-700 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">6+</div>
+                  <div class="w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-900 flex items-center justify-center text-[10px] lg:text-xs font-bold text-slate-600 dark:text-slate-300">thn</div>
                </div>
                <div class="text-xs lg:text-sm font-medium">
-                  <span class="block text-slate-900 dark:text-white font-bold">Proven Experience</span>
-                  in Web Development
+                  <span class="block text-slate-900 dark:text-white font-bold">Pengalaman terbukti</span>
+                  di pengembangan web sejak 2020
                </div>
             </div>
           </div>

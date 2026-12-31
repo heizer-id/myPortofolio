@@ -67,8 +67,8 @@ useHead({
                   </p>
 
                   <div class="flex flex-wrap gap-4">
-                     <a :href="project.link" target="_blank" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white rounded-xl font-medium transition-all shadow-lg shadow-primary/25 hover:-translate-y-1 flex items-center gap-2">
-                        Visit Website
+                     <a v-if="project.link && project.link !== '#'" :href="project.link" target="_blank" rel="noopener noreferrer" class="px-8 py-3 bg-primary hover:bg-primary/90 text-white rounded-xl font-medium transition-all shadow-lg shadow-primary/25 hover:-translate-y-1 flex items-center gap-2">
+                        Kunjungi Website
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                            <line x1="5" y1="12" x2="19" y2="12"></line>
                            <polyline points="12 5 19 12 12 19"></polyline>

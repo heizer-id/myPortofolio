@@ -20,23 +20,23 @@ const goToWork = () => clearError({ redirect: '/#projects' })
       <div class="error-header">
          <span class="text-muted is-flex items-center gap-2">
             <span class="status-dot" style="background-color: #9CA3AF;"></span>
-            Oops! 404
+            Ups! 404
          </span>
       </div>
 
       <!-- Main Content -->
       <div class="error-content">
         <div class="avatar-container">
-           <img src="https://ui-avatars.com/api/?name=Nur+Sawaluddin&background=111827&color=fff&size=200" alt="Nur Sawaluddin" class="avatar-img">
+           <img src="/images/profile-photo.png" alt="Nur Sawaluddin" class="avatar-img">
            <div class="avatar-ring"></div>
         </div>
 
-        <h1 class="error-title">Page not found.</h1>
-        <p class="error-subtitle">The page does not exist.</p>
+        <h1 class="error-title">Halaman tidak ditemukan.</h1>
+        <p class="error-subtitle">Halaman yang kamu cari tidak ada.</p>
 
         <div class="action-buttons">
-          <button @click="goHome" class="btn btn-primary">Back to Home</button>
-          <button @click="goToWork" class="btn btn-outline">See My Work &rarr;</button>
+          <button @click="goHome" class="btn btn-primary">Kembali ke Beranda</button>
+          <button @click="goToWork" class="btn btn-outline">Lihat Project &rarr;</button>
         </div>
       </div>
 
@@ -46,15 +46,11 @@ const goToWork = () => clearError({ redirect: '/#projects' })
             <div class="social-header">
                <span class="text-muted is-flex items-center gap-2">
                   <span class="status-dot" style="background-color: #9CA3AF;"></span>
-                  Follow Me
+                  Ikuti Saya
                </span>
             </div>
             <div class="social-icons">
-               <!-- Placeholder Icons for X, IG, Dribbble, LinkedIn -->
-               <a href="#" class="social-icon">X</a>
-               <a href="#" class="social-icon">Instagram</a>
-               <a href="#" class="social-icon">Dribbble</a>
-               <a href="#" class="social-icon">LinkedIn</a>
+               <a href="https://github.com/heizer-id" target="_blank" rel="noopener noreferrer" class="social-icon">GitHub</a>
             </div>
          </div>
          <div class="copyright text-center text-xs text-muted mt-lg">
